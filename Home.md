@@ -4,7 +4,7 @@ Membangun Koneksi yang Lebih Kuat dengan [Lematang.com](http://lematang.com) di 
 1. Desain yang Menarik dan Responsif
 > Website kami dirancang dengan desain yang modern dan responsif, sehingga dapat dinikmati dengan nyaman di berbagai perangkat, mulai dari smartphone hingga laptop.Tampilan yang sederhana dan mudah digunakan memastikan pengalaman pengguna yang optimal.
 2. Fungsi yang Lengkap:
-Kami menawarkan berbagai fitur yang lengkap untuk memenuhi kebutuhan Anda, termasuk blog, galeri, kontak, dan fitur lainnya yang dapat disesuaikan dengan kebutuhan bisnis Anda.
+> Kami menawarkan berbagai fitur yang lengkap untuk memenuhi kebutuhan Anda, termasuk blog, galeri, kontak, dan fitur lainnya yang dapat disesuaikan dengan kebutuhan bisnis Anda.
 Dengan fitur-fitur ini, Anda dapat dengan mudah mempromosikan produk atau jasa Anda serta meningkatkan interaksi dengan pelanggan.
 3. Pengembangan yang Terus-Menerus:
 > Kami terus mengembangkan dan meningkatkan teknologi untuk memastikan bahwa website Anda selalu up-to-date dan kompatibel dengan perangkat lunak terbaru. Dengan demikian, Anda dapat yakin bahwa website Anda akan tetap stabil dan berfungsi dengan baik.
